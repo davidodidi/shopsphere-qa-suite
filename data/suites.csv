@@ -1,91 +1,91 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"passed","Thu Dec 17 07:56:25 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","3596","","Product API - HTTP Protocol Validation","","GET products by category returns filtered results","","GET products by category returns filtered results","  As a QA Engineer
-  I want to validate the Product REST API
-  So that the SOA backend services meet contract requirements"
-"passed","Thu Dec 17 07:56:25 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","3595","","Product API - HTTP Protocol Validation","","GET product by valid ID returns product details","","GET product by valid ID returns product details","  As a QA Engineer
-  I want to validate the Product REST API
-  So that the SOA backend services meet contract requirements"
-"passed","Thu Dec 17 07:57:36 UTC 2026","Thu Dec 17 07:57:40 UTC 2026","3266","","User Authentication","","Login validation with multiple user types","","Login validation with multiple user types","  As a ShopSphere customer
-  I want to log into my account
-  So that I can access my personalised shopping experience"
-"passed","Thu Dec 17 07:56:25 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","3638","","Product API - HTTP Protocol Validation","","GET all products returns HTTP 200 with JSON body","","GET all products returns HTTP 200 with JSON body","  As a QA Engineer
-  I want to validate the Product REST API
-  So that the SOA backend services meet contract requirements"
-"passed","Thu Dec 17 07:57:46 UTC 2026","Thu Dec 17 07:57:50 UTC 2026","3322","","Product Browsing","","Sort products by name A to Z","","Sort products by name A to Z","  As a ShopSphere customer
+"passed","Fri Dec 18 07:34:42 UTC 2026","Fri Dec 18 07:34:46 UTC 2026","3668","","Product Browsing","","Sort products by name A to Z","","Sort products by name A to Z","  As a ShopSphere customer
   I want to browse and sort products
   So that I can find what I want to buy"
-"passed","Thu Dec 17 07:56:28 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","280","","User Service API Validation","","GET user by invalid ID returns HTTP 404","","GET user by invalid ID returns HTTP 404","  As a QA Engineer
-  I want to validate User REST API endpoints
-  So that user management SOA service is functioning correctly"
-"passed","Thu Dec 17 07:57:29 UTC 2026","Thu Dec 17 07:57:36 UTC 2026","7306","","User Authentication","","Login validation with multiple user types","","Login validation with multiple user types","  As a ShopSphere customer
+"passed","Fri Dec 18 07:33:17 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","4387","","Product API - HTTP Protocol Validation","","GET product by valid ID returns product details","","GET product by valid ID returns product details","  As a QA Engineer
+  I want to validate the Product REST API
+  So that the SOA backend services meet contract requirements"
+"passed","Fri Dec 18 07:34:23 UTC 2026","Fri Dec 18 07:34:24 UTC 2026","1320","","User Authentication","","Login fails with invalid password","","Login fails with invalid password","  As a ShopSphere customer
   I want to log into my account
   So that I can access my personalised shopping experience"
-"passed","Thu Dec 17 07:57:43 UTC 2026","Thu Dec 17 07:57:46 UTC 2026","3379","","Product Browsing","","Sort products by price low to high","","Sort products by price low to high","  As a ShopSphere customer
-  I want to browse and sort products
-  So that I can find what I want to buy"
-"passed","Thu Dec 17 07:56:25 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","3606","","Product API - HTTP Protocol Validation","","DELETE product returns HTTP 200 or 204","","DELETE product returns HTTP 200 or 204","  As a QA Engineer
-  I want to validate the Product REST API
-  So that the SOA backend services meet contract requirements"
-"passed","Thu Dec 17 07:56:25 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","3577","","Product API - HTTP Protocol Validation","","POST create product returns HTTP 201","","POST create product returns HTTP 201","  As a QA Engineer
-  I want to validate the Product REST API
-  So that the SOA backend services meet contract requirements"
-"passed","Thu Dec 17 07:56:25 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","3420","","Product API - HTTP Protocol Validation","","HEAD request returns headers without body","","HEAD request returns headers without body","  As a QA Engineer
-  I want to validate the Product REST API
-  So that the SOA backend services meet contract requirements"
-"passed","Thu Dec 17 07:56:25 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","3613","","Product API - HTTP Protocol Validation","","PATCH partial update product price","","PATCH partial update product price","  As a QA Engineer
-  I want to validate the Product REST API
-  So that the SOA backend services meet contract requirements"
-"passed","Thu Dec 17 07:56:28 UTC 2026","Thu Dec 17 07:56:29 UTC 2026","475","","User Service API Validation","","GET users in ascending sort order","","GET users in ascending sort order","  As a QA Engineer
-  I want to validate User REST API endpoints
-  So that user management SOA service is functioning correctly"
-"passed","Thu Dec 17 07:57:14 UTC 2026","Thu Dec 17 07:57:16 UTC 2026","1144","","User Authentication","","Successful login with valid credentials","","Successful login with valid credentials","  As a ShopSphere customer
-  I want to log into my account
-  So that I can access my personalised shopping experience"
-"passed","Thu Dec 17 07:57:07 UTC 2026","Thu Dec 17 07:57:11 UTC 2026","3310","","End-to-End Checkout Flow","","Complete successful checkout flow","","Complete successful checkout flow","  As a ShopSphere customer
+"passed","Fri Dec 18 07:36:25 UTC 2026","Fri Dec 18 07:36:27 UTC 2026","2357","","End-to-End Checkout Flow","","Multiple items can be purchased together","","Multiple items can be purchased together","  As a ShopSphere customer
   I want to complete a purchase
   So that I can receive my ordered items"
-"passed","Thu Dec 17 07:57:16 UTC 2026","Thu Dec 17 07:57:19 UTC 2026","3305","","User Authentication","","Login fails with invalid username","","Login fails with invalid username","  As a ShopSphere customer
-  I want to log into my account
-  So that I can access my personalised shopping experience"
-"passed","Thu Dec 17 07:57:23 UTC 2026","Thu Dec 17 07:57:26 UTC 2026","3273","","User Authentication","","Locked out user cannot login","","Locked out user cannot login","  As a ShopSphere customer
-  I want to log into my account
-  So that I can access my personalised shopping experience"
-"passed","Thu Dec 17 07:56:24 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","3610","","User Service API Validation","","GET all users returns HTTP 200","","GET all users returns HTTP 200","  As a QA Engineer
+"passed","Fri Dec 18 07:33:21 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","287","","User Service API Validation","","GET users in ascending sort order","","GET users in ascending sort order","  As a QA Engineer
   I want to validate User REST API endpoints
   So that user management SOA service is functioning correctly"
-"passed","Thu Dec 17 07:56:25 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","3585","","Product API - HTTP Protocol Validation","","GET product by invalid ID returns HTTP 404","","GET product by invalid ID returns HTTP 404","  As a QA Engineer
+"passed","Fri Dec 18 07:33:17 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","4410","","Product API - HTTP Protocol Validation","","HEAD request returns headers without body","","HEAD request returns headers without body","  As a QA Engineer
   I want to validate the Product REST API
   So that the SOA backend services meet contract requirements"
-"passed","Thu Dec 17 07:57:40 UTC 2026","Thu Dec 17 07:57:43 UTC 2026","3312","","Product Browsing","","Products page displays items","","Products page displays items","  As a ShopSphere customer
+"passed","Fri Dec 18 07:34:35 UTC 2026","Fri Dec 18 07:34:38 UTC 2026","3367","","Product Browsing","","Products page displays items","","Products page displays items","  As a ShopSphere customer
   I want to browse and sort products
   So that I can find what I want to buy"
-"passed","Thu Dec 17 07:57:11 UTC 2026","Thu Dec 17 07:57:12 UTC 2026","1788","","End-to-End Checkout Flow","","Checkout fails without filling in required fields","","Checkout fails without filling in required fields","  As a ShopSphere customer
+"passed","Fri Dec 18 07:36:23 UTC 2026","Fri Dec 18 07:36:25 UTC 2026","1738","","End-to-End Checkout Flow","","Checkout fails without filling in required fields","","Checkout fails without filling in required fields","  As a ShopSphere customer
   I want to complete a purchase
   So that I can receive my ordered items"
-"passed","Thu Dec 17 07:57:53 UTC 2026","Thu Dec 17 07:57:56 UTC 2026","3299","","Product Browsing","","Add product to cart from listing","","Add product to cart from listing","  As a ShopSphere customer
-  I want to browse and sort products
-  So that I can find what I want to buy"
-"passed","Thu Dec 17 07:56:28 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","259","","User Service API Validation","","GET user by valid ID returns user details","","GET user by valid ID returns user details","  As a QA Engineer
+"passed","Fri Dec 18 07:36:19 UTC 2026","Fri Dec 18 07:36:23 UTC 2026","3927","","End-to-End Checkout Flow","","Complete successful checkout flow","","Complete successful checkout flow","  As a ShopSphere customer
+  I want to complete a purchase
+  So that I can receive my ordered items"
+"passed","Fri Dec 18 07:34:27 UTC 2026","Fri Dec 18 07:34:33 UTC 2026","6279","","User Authentication","","Login validation with multiple user types","","Login validation with multiple user types","  As a ShopSphere customer
+  I want to log into my account
+  So that I can access my personalised shopping experience"
+"passed","Fri Dec 18 07:33:21 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","262","","User Service API Validation","","Login with valid credentials returns token","","Login with valid credentials returns token","  As a QA Engineer
   I want to validate User REST API endpoints
   So that user management SOA service is functioning correctly"
-"passed","Thu Dec 17 07:56:24 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","3604","","Product API - HTTP Protocol Validation","","PUT update product returns HTTP 200","","PUT update product returns HTTP 200","  As a QA Engineer
+"passed","Fri Dec 18 07:34:46 UTC 2026","Fri Dec 18 07:34:49 UTC 2026","3449","","Product Browsing","","View product detail page","","View product detail page","  As a ShopSphere customer
+  I want to browse and sort products
+  So that I can find what I want to buy"
+"passed","Fri Dec 18 07:33:17 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","4396","","Product API - HTTP Protocol Validation","","POST create product returns HTTP 201","","POST create product returns HTTP 201","  As a QA Engineer
   I want to validate the Product REST API
   So that the SOA backend services meet contract requirements"
-"passed","Thu Dec 17 07:56:28 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","307","","User Service API Validation","","GET limited users list respects limit parameter","","GET limited users list respects limit parameter","  As a QA Engineer
+"passed","Fri Dec 18 07:33:21 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","248","","User Service API Validation","","GET user by invalid ID returns HTTP 404","","GET user by invalid ID returns HTTP 404","  As a QA Engineer
   I want to validate User REST API endpoints
   So that user management SOA service is functioning correctly"
-"passed","Thu Dec 17 07:57:26 UTC 2026","Thu Dec 17 07:57:29 UTC 2026","3280","","User Authentication","","Login validation with multiple user types","","Login validation with multiple user types","  As a ShopSphere customer
-  I want to log into my account
-  So that I can access my personalised shopping experience"
-"passed","Thu Dec 17 07:57:19 UTC 2026","Thu Dec 17 07:57:23 UTC 2026","3358","","User Authentication","","Login fails with invalid password","","Login fails with invalid password","  As a ShopSphere customer
-  I want to log into my account
-  So that I can access my personalised shopping experience"
-"passed","Thu Dec 17 07:57:50 UTC 2026","Thu Dec 17 07:57:53 UTC 2026","3413","","Product Browsing","","View product detail page","","View product detail page","  As a ShopSphere customer
+"passed","Fri Dec 18 07:33:17 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","4456","","Product API - HTTP Protocol Validation","","GET all products returns HTTP 200 with JSON body","","GET all products returns HTTP 200 with JSON body","  As a QA Engineer
+  I want to validate the Product REST API
+  So that the SOA backend services meet contract requirements"
+"passed","Fri Dec 18 07:34:49 UTC 2026","Fri Dec 18 07:34:53 UTC 2026","3493","","Product Browsing","","Add product to cart from listing","","Add product to cart from listing","  As a ShopSphere customer
   I want to browse and sort products
   So that I can find what I want to buy"
-"passed","Thu Dec 17 07:57:12 UTC 2026","Thu Dec 17 07:57:14 UTC 2026","1961","","End-to-End Checkout Flow","","Multiple items can be purchased together","","Multiple items can be purchased together","  As a ShopSphere customer
-  I want to complete a purchase
-  So that I can receive my ordered items"
-"passed","Thu Dec 17 07:56:28 UTC 2026","Thu Dec 17 07:56:28 UTC 2026","290","","User Service API Validation","","Login with valid credentials returns token","","Login with valid credentials returns token","  As a QA Engineer
+"passed","Fri Dec 18 07:33:21 UTC 2026","Fri Dec 18 07:33:22 UTC 2026","347","","User Service API Validation","","GET limited users list respects limit parameter","","GET limited users list respects limit parameter","  As a QA Engineer
   I want to validate User REST API endpoints
   So that user management SOA service is functioning correctly"
+"passed","Fri Dec 18 07:33:17 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","4374","","Product API - HTTP Protocol Validation","","GET products by category returns filtered results","","GET products by category returns filtered results","  As a QA Engineer
+  I want to validate the Product REST API
+  So that the SOA backend services meet contract requirements"
+"passed","Fri Dec 18 07:34:33 UTC 2026","Fri Dec 18 07:34:35 UTC 2026","1385","","User Authentication","","Login validation with multiple user types","","Login validation with multiple user types","  As a ShopSphere customer
+  I want to log into my account
+  So that I can access my personalised shopping experience"
+"passed","Fri Dec 18 07:33:17 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","4424","","Product API - HTTP Protocol Validation","","PATCH partial update product price","","PATCH partial update product price","  As a QA Engineer
+  I want to validate the Product REST API
+  So that the SOA backend services meet contract requirements"
+"passed","Fri Dec 18 07:33:17 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","4425","","User Service API Validation","","GET all users returns HTTP 200","","GET all users returns HTTP 200","  As a QA Engineer
+  I want to validate User REST API endpoints
+  So that user management SOA service is functioning correctly"
+"passed","Fri Dec 18 07:33:17 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","4386","","Product API - HTTP Protocol Validation","","DELETE product returns HTTP 200 or 204","","DELETE product returns HTTP 200 or 204","  As a QA Engineer
+  I want to validate the Product REST API
+  So that the SOA backend services meet contract requirements"
+"passed","Fri Dec 18 07:34:22 UTC 2026","Fri Dec 18 07:34:23 UTC 2026","1221","","User Authentication","","Login fails with invalid username","","Login fails with invalid username","  As a ShopSphere customer
+  I want to log into my account
+  So that I can access my personalised shopping experience"
+"passed","Fri Dec 18 07:33:17 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","4395","","Product API - HTTP Protocol Validation","","PUT update product returns HTTP 200","","PUT update product returns HTTP 200","  As a QA Engineer
+  I want to validate the Product REST API
+  So that the SOA backend services meet contract requirements"
+"passed","Fri Dec 18 07:33:21 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","220","","User Service API Validation","","GET user by valid ID returns user details","","GET user by valid ID returns user details","  As a QA Engineer
+  I want to validate User REST API endpoints
+  So that user management SOA service is functioning correctly"
+"passed","Fri Dec 18 07:34:24 UTC 2026","Fri Dec 18 07:34:26 UTC 2026","1262","","User Authentication","","Locked out user cannot login","","Locked out user cannot login","  As a ShopSphere customer
+  I want to log into my account
+  So that I can access my personalised shopping experience"
+"passed","Fri Dec 18 07:33:17 UTC 2026","Fri Dec 18 07:33:21 UTC 2026","4173","","Product API - HTTP Protocol Validation","","GET product by invalid ID returns HTTP 404","","GET product by invalid ID returns HTTP 404","  As a QA Engineer
+  I want to validate the Product REST API
+  So that the SOA backend services meet contract requirements"
+"passed","Fri Dec 18 07:34:20 UTC 2026","Fri Dec 18 07:34:22 UTC 2026","1398","","User Authentication","","Successful login with valid credentials","","Successful login with valid credentials","  As a ShopSphere customer
+  I want to log into my account
+  So that I can access my personalised shopping experience"
+"passed","Fri Dec 18 07:34:38 UTC 2026","Fri Dec 18 07:34:42 UTC 2026","4180","","Product Browsing","","Sort products by price low to high","","Sort products by price low to high","  As a ShopSphere customer
+  I want to browse and sort products
+  So that I can find what I want to buy"
+"passed","Fri Dec 18 07:34:26 UTC 2026","Fri Dec 18 07:34:27 UTC 2026","1248","","User Authentication","","Login validation with multiple user types","","Login validation with multiple user types","  As a ShopSphere customer
+  I want to log into my account
+  So that I can access my personalised shopping experience"
